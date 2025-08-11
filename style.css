@@ -1,0 +1,278 @@
+body{
+margin: 0;
+}
+
+#container{
+width: 1440px;
+height: 3306px;
+margin: 0 auto; 
+
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    
+}
+nav li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+}
+
+
+.nav-1 h2{
+width: 243px;
+height: 52.2px;
+color: rgba(58, 58, 58, 1);
+font-size: 24px;
+font-weight: 600;
+}
+.nav-2 ul{
+    display: flex;
+    gap: 50px;
+}
+
+
+.nav-2 span{
+width: 74px;
+height: 34.8px;
+color: rgba(58, 58, 58, 1);
+font-size: 19px;
+font-weight: 400;
+}
+
+
+.head-sec-2{
+display: flex;
+}
+
+.sec-2-d1{
+width: 1440px;
+height: 306px;
+}
+
+.sec-2-d2{
+background-image: url('images/Circle\ design.svg');
+background-repeat: no-repeat;
+padding: 30px;
+margin-top: 80px;
+}
+
+.sec-2-d1-h2{
+width: 582px;
+height: 133px;
+color: rgba(58, 58, 58, 1);
+font-size: 52px;
+font-weight: 600;
+margin-top: 145px;
+}
+
+
+.sec-2-d1-h6{
+width: 505px;
+height: 60.9px;
+color: rgba(58, 58, 58, 1);;
+font-size: 16px;
+font-weight: 400;
+}
+
+.btn-1{
+width: 196px;
+height: 44px;
+border-radius: 31px;
+border: none;
+background: rgba(224, 44, 109, 1);
+}
+
+.btn-1 span{
+width: 116px;
+height: 24px;
+color: rgba(255, 255, 255, 1);
+font-size: 16px;
+font-weight: 600;
+}
+
+
+.sec-2-d2{
+width: 475px;
+height: 475px;
+}
+
+.prod-box-1,.prod-box-2,.prod-box-3,.prod-box-4,.prod-box-5,.prod-box-6,.prod-box-7,.prod-box-8,.prod-box-9{
+width: 329px;
+height: 476px;
+border-radius: 5px;
+box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, 0.15);
+background: rgba(255, 255, 255, 1);
+margin-bottom: 30px;
+}
+
+.prod-box-1 img,.prod-box-2 img,.prod-box-3 img,.prod-box-4 img,.prod-box-5 img,.prod-box-6 img,.prod-box-7 img,.prod-box-8 img,.prod-box-9 img{
+width: 300px;
+height: 246px;
+border-radius: 5px;
+margin: 15px 17px 0 15px;
+}
+
+.prod-box-1 h4,.prod-box-2 h4,.prod-box-3 h4,.prod-box-4 h4,.prod-box-5 h4,.prod-box-6 h4,.prod-box-7 h4,.prod-box-8 h4,.prod-box-9 h4{
+width: 151px;
+height: 40px;
+font-size: 28px;
+font-weight: 500;
+margin: 0 0 15px 15px;
+}
+
+.prod-box-1 h6,.prod-box-2 h6,.prod-box-3 h6,.prod-box-4 h6,.prod-box-5 h6,.prod-box-6 h6,.prod-box-7 h6,.prod-box-8 h6,.prod-box-9 h6{
+width: 82px;
+height: 36px;
+color: rgba(0, 0, 0, 0.87);
+font-size: 24px;
+font-weight: 400;
+margin:6px 0 0 15px ;
+}
+
+.prod-box-1 p,.prod-box-2 p,.prod-box-3 p,.prod-box-4 p,.prod-box-5 p,.prod-box-6 p,.prod-box-7 p,.prod-box-8 p,.prod-box-9 p{
+width: 196px;
+height: 61px;
+font-size: 14px;
+font-weight: 600;
+color: rgba(94, 99, 102, 1);
+margin: 22px 0 15px 15px;
+}
+
+.main-sec-1{
+display: grid;
+grid-template-columns: repeat(3,400px);
+}
+
+.main-sec-1-h3{
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: -300px;
+margin-bottom: 50px;
+}
+
+.logo{
+width: 1110px;
+height: 110px;
+display: flex;
+gap: 100px;
+margin-top: 100px;
+margin-left: 100px;
+}
+
+.main-sec-2{
+width: 1440px;
+height: 400px;
+display: flex;
+gap: 100px;
+margin-top: 180px;
+}
+
+.gear-image{
+width: 404px;
+height: 270px;
+border-radius: 7px;
+}
+
+.features h3{
+width: 610px;
+height: 60px;
+color: rgba(10, 8, 38, 1);
+font-size: 38px;
+font-weight: 600;
+margin-bottom: 15px;
+}
+.features p{
+width: 501px;
+height: 88px;
+color: rgba(108, 108, 108, 1);
+font-size: 16px;
+font-weight: 600;
+}
+
+.foot-sec-1{
+width: 1440px;
+height: 270px;
+background: rgba(10, 8, 38, 1);
+/* background-color: black; */
+/* margin-bottom: 0px; */
+margin: 0 0 30px 0;
+}
+
+.foot-sec-1 h3{
+width: 243px;
+height: 36px;
+color: rgba(255, 255, 255, 1);
+font-size: 24px;
+font-weight: 600;
+margin: 89px 590px 0 590px;
+padding-top: 50px;
+}
+
+.foot-p1{
+width: 362px;
+height: 24px;
+font-size: 14px;
+font-weight: 600;
+color: rgba(255, 255, 255, 1);
+margin: 19px 410px 0 580px;
+}
+
+.foot-p2{
+width: 224px;
+height: 54px;
+font-size: 14px;
+font-weight: 600;
+color: rgb(112, 106, 106);
+margin: 19px 310px 0 650px;
+}
+
+.icon-1{
+width: 32px;
+height: 32px;
+/* margin: 0 310px 0 650px; */
+filter: brightness(0) invert(1);
+padding: 0 0 50px 0;
+}
+
+.icon-2{
+width: 32px;
+height: 32px;
+filter: brightness(0) invert(1);
+padding: 0 0 50px 0;
+}
+.icon-3{
+width: 32px;
+height: 32px;
+filter: brightness(0) invert(1);
+padding: 0 0 50px 0;
+}
+.icon-4{
+width: 32px;
+height: 32px;
+filter: brightness(0) invert(1);
+margin-bottom: 50px;
+}
+
+.icon-all{
+display: flex;
+gap: 20px;
+justify-content: center;
+align-items: center;
+}
+
+
+
+
+
